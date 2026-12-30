@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="منى مصطفى · Muna Mustafa">
+<meta name="copyright" content="© 2026 Muna Mustafa. All rights reserved.">
 <title>مرآة وصدى – ومضات ذكية</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Rubik:wght@400;500;700;800&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -1150,7 +1152,7 @@ let presetEvent="";try{presetEvent=new URLSearchParams(location.search).get("eve
 function langBar(){
   return `<div class="lang-switcher" role="group" aria-label="Language">${[["ar","العربية"],["he","עברית"],["en","English"]].map(([k,n])=>`<button class="lang-btn ${k===lang?"active":""}" data-lang="${k}">${n}</button>`).join("")}</div>`;
 }
-function footer(){const c=C();return `<footer><p>${c.footer}</p><p style="margin-top:6px"><a href="${PLATFORM_URL}" target="_blank" rel="noopener">${c.platform}</a></p></footer>`;}
+function footer(){const c=C();return `<footer><p>${c.footer} · <a href="${PLATFORM_URL}?lang=${lang}#/terms" target="_blank" rel="noopener">${{ar:"شروط الاستخدام",he:"תנאי שימוש",en:"Terms of use"}[lang]||"شروط الاستخدام"}</a></p><p style="margin-top:6px"><a href="${PLATFORM_URL}" target="_blank" rel="noopener">${c.platform}</a></p></footer>`;}
 
 /* ---------- home ---------- */
 function renderHome(){
